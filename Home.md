@@ -1,1 +1,1 @@
-Welcome to the chainduoduo wiki!
+[【峰会“链”英雄】复杂美吴思进：最近找我们的风投有近十家](https://github.com/JackyKen/chainduoduo/wiki/%E3%80%90%E5%B3%B0%E4%BC%9A%E2%80%9C%E9%93%BE%E2%80%9D%E8%8B%B1%E9%9B%84%E3%80%91%E5%A4%8D%E6%9D%82%E7%BE%8E%E5%90%B4%E6%80%9D%E8%BF%9B%EF%BC%9A%E6%9C%80%E8%BF%91%E6%89%BE%E6%88%91%E4%BB%AC%E7%9A%84%E9%A3%8E%E6%8A%95%E6%9C%89%E8%BF%91%E5%8D%81%E5%AE%B6)
